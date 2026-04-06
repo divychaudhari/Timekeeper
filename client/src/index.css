@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply text-slate-800 dark:text-slate-100;
+}
+
+.card {
+  @apply bg-white dark:bg-slate-800 rounded-xl shadow-sm p-4 border border-slate-200 dark:border-slate-700;
+}
+
+.btn {
+  @apply px-4 py-2 rounded-lg text-sm font-medium transition hover:scale-[1.01] active:scale-[0.99];
+}
